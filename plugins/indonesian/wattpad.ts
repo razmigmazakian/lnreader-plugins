@@ -12,7 +12,6 @@ import {
 
 const SITE = 'https://www.wattpad.com';
 const API = `${SITE}/api/v3`;
-const LANGUAGE = 20; // Bahasa Indonesia
 const PAGE_SIZE = 50;
 /** Wattpad's endpoint silently stops paginating past ~1500 stories. */
 const MAX_OFFSET = 1500;
@@ -99,11 +98,14 @@ const cleanChapterHtml = (html: string, baseUrl: string): string => {
 };
 
 class WattpadPlugin implements Plugin.PluginBase {
-  id = 'wattpad';
+  constructor(
+    readonly id: string,
+    private readonly language: number,
+  ) {}
   name = 'Wattpad';
   icon = 'src/id/wattpad/icon.png';
   site = `${SITE}/`;
-  version = '1.0.1';
+  version = '1.0.2';
 
   filters = {
     category: {
@@ -169,7 +171,7 @@ class WattpadPlugin implements Plugin.PluginBase {
     const params = new URLSearchParams({
       limit: String(PAGE_SIZE),
       offset: String(offset),
-      language: String(LANGUAGE),
+      language: String(this.language),
       fields: 'stories(id,title,cover)',
       ...extra,
     });
@@ -298,4 +300,4 @@ class WattpadPlugin implements Plugin.PluginBase {
   };
 }
 
-export default new WattpadPlugin();
+export default new WattpadPlugin('wattpad', 20);

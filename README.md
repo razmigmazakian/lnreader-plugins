@@ -1,5 +1,15 @@
 # LNReader Plugins
 
+## English add-on catalog
+
+In LNReader, add this second plugin repository alongside the original catalog. Refresh and enable English, then install **Wattpad** and **Read Online Free Book** from this catalog. No QuickNovel installation is required.
+
+```text
+https://raw.githubusercontent.com/razmigmazakian/lnreader-plugins/Codex/dev-2/.dist/plugins.min.json
+```
+
+The English Wattpad variant shares the Indonesian adapter and uses a distinct ID and language filter. Read Online Free Book shows recent titles and treats each numbered page as a chapter. Only open material you have permission to read.
+
 <p>
 <img alt="Total number of available plugins" src="https://raw.githubusercontent.com/LNReader/lnreader-plugins/plugins/v3.0.0/total.svg">
 <img alt="Open plugin requests" src="https://img.shields.io/github/issues/lnreader/lnreader-plugins/plugin%20request?color=success&label=plugin%20requests">
