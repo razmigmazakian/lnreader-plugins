@@ -2,7 +2,7 @@
 
 ## English add-on catalog
 
-In LNReader, add this second plugin repository alongside the original catalog. Refresh and enable English, then install **Wattpad** and **Read Online Free Book** from this catalog. No QuickNovel installation is required.
+In LNReader, add this second plugin repository alongside the original catalog. Refresh and enable English, then install **Wattpad**, **MTL Novel ME** and **Read Online Free Book** from this catalog. No QuickNovel installation is required.
 
 ```text
 https://raw.githubusercontent.com/razmigmazakian/lnreader-plugins/Codex/dev-2/.dist/plugins.min.json
